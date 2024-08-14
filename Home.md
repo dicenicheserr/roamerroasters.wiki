@@ -1,4 +1,5 @@
 Welcome to the roamerroasters wiki!
+
 8/14: Theme uploaded to repository prior to CSA pickup, Subscription links or blog active.
 > shop active and shopping cart enabled
 8/13: Password access removed from published site when visitors first land on page.
